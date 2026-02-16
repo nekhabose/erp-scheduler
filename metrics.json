@@ -1,0 +1,94 @@
+{
+  "movedWorkOrders": 947,
+  "unchangedWorkOrders": 53,
+  "totalWorkOrders": 1000,
+  "totalDelayIntroducedMinutes": 22022969,
+  "totalEndDeltaMinutes": 22022969,
+  "maxEndDeltaMinutes": 50066,
+  "totalWorkingMinutes": 60000,
+  "totalAvailableShiftMinutes": 132743,
+  "utilizationPercent": 45.2,
+  "totalIdleMinutes": 72743,
+  "workCenterAnalysis": [
+    {
+      "workCenterId": "WC-001",
+      "totalWorkingMinutes": 5340,
+      "totalAvailableShiftMinutes": 13537,
+      "utilizationPercent": 39.45,
+      "totalIdleMinutes": 8197,
+      "movedWorkOrders": 83
+    },
+    {
+      "workCenterId": "WC-002",
+      "totalWorkingMinutes": 5580,
+      "totalAvailableShiftMinutes": 12840,
+      "utilizationPercent": 43.46,
+      "totalIdleMinutes": 7260,
+      "movedWorkOrders": 91
+    },
+    {
+      "workCenterId": "WC-003",
+      "totalWorkingMinutes": 5700,
+      "totalAvailableShiftMinutes": 11283,
+      "utilizationPercent": 50.52,
+      "totalIdleMinutes": 5583,
+      "movedWorkOrders": 92
+    },
+    {
+      "workCenterId": "WC-004",
+      "totalWorkingMinutes": 6180,
+      "totalAvailableShiftMinutes": 13131,
+      "utilizationPercent": 47.06,
+      "totalIdleMinutes": 6951,
+      "movedWorkOrders": 98
+    },
+    {
+      "workCenterId": "WC-005",
+      "totalWorkingMinutes": 6420,
+      "totalAvailableShiftMinutes": 16583,
+      "utilizationPercent": 38.71,
+      "totalIdleMinutes": 10163,
+      "movedWorkOrders": 101
+    },
+    {
+      "workCenterId": "WC-006",
+      "totalWorkingMinutes": 6480,
+      "totalAvailableShiftMinutes": 12519,
+      "utilizationPercent": 51.76,
+      "totalIdleMinutes": 6039,
+      "movedWorkOrders": 98
+    },
+    {
+      "workCenterId": "WC-007",
+      "totalWorkingMinutes": 6000,
+      "totalAvailableShiftMinutes": 13411,
+      "utilizationPercent": 44.74,
+      "totalIdleMinutes": 7411,
+      "movedWorkOrders": 92
+    },
+    {
+      "workCenterId": "WC-008",
+      "totalWorkingMinutes": 6360,
+      "totalAvailableShiftMinutes": 13151,
+      "utilizationPercent": 48.36,
+      "totalIdleMinutes": 6791,
+      "movedWorkOrders": 100
+    },
+    {
+      "workCenterId": "WC-009",
+      "totalWorkingMinutes": 6120,
+      "totalAvailableShiftMinutes": 12926,
+      "utilizationPercent": 47.35,
+      "totalIdleMinutes": 6806,
+      "movedWorkOrders": 98
+    },
+    {
+      "workCenterId": "WC-010",
+      "totalWorkingMinutes": 5820,
+      "totalAvailableShiftMinutes": 13362,
+      "utilizationPercent": 43.56,
+      "totalIdleMinutes": 7542,
+      "movedWorkOrders": 94
+    }
+  ]
+}

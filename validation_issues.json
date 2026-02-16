@@ -1,0 +1,206 @@
+[
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-003",
+    "workOrderId": "WO-000123",
+    "message": "Shift boundary issue: WO-000123 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-006",
+    "workOrderId": "WO-000136",
+    "message": "Shift boundary issue: WO-000136 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-003",
+    "workOrderId": "WO-000139",
+    "message": "Shift boundary issue: WO-000139 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-001",
+    "workOrderId": "WO-000141",
+    "message": "Shift boundary issue: WO-000141 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-005",
+    "workOrderId": "WO-000155",
+    "message": "Shift boundary issue: WO-000155 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-007",
+    "workOrderId": "WO-000166",
+    "message": "Shift boundary issue: WO-000166 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-009",
+    "workOrderId": "WO-000219",
+    "message": "Shift boundary issue: WO-000219 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-005",
+    "workOrderId": "WO-000225",
+    "message": "Shift boundary issue: WO-000225 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-009",
+    "workOrderId": "WO-000229",
+    "message": "Shift boundary issue: WO-000229 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-005",
+    "workOrderId": "WO-000255",
+    "message": "Shift boundary issue: WO-000255 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-006",
+    "workOrderId": "WO-000257",
+    "message": "Shift boundary issue: WO-000257 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-009",
+    "workOrderId": "WO-000269",
+    "message": "Shift boundary issue: WO-000269 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-004",
+    "workOrderId": "WO-000384",
+    "message": "Shift boundary issue: WO-000384 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-008",
+    "workOrderId": "WO-000468",
+    "message": "Shift boundary issue: WO-000468 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-010",
+    "workOrderId": "WO-000480",
+    "message": "Shift boundary issue: WO-000480 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-005",
+    "workOrderId": "WO-000521",
+    "message": "Shift boundary issue: WO-000521 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-006",
+    "workOrderId": "WO-000526",
+    "message": "Shift boundary issue: WO-000526 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-002",
+    "workOrderId": "WO-000532",
+    "message": "Shift boundary issue: WO-000532 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-007",
+    "workOrderId": "WO-000547",
+    "message": "Shift boundary issue: WO-000547 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-008",
+    "workOrderId": "WO-000614",
+    "message": "Shift boundary issue: WO-000614 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-004",
+    "workOrderId": "WO-000636",
+    "message": "Shift boundary issue: WO-000636 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-002",
+    "workOrderId": "WO-000652",
+    "message": "Shift boundary issue: WO-000652 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-007",
+    "workOrderId": "WO-000657",
+    "message": "Shift boundary issue: WO-000657 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-008",
+    "workOrderId": "WO-000658",
+    "message": "Shift boundary issue: WO-000658 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-008",
+    "workOrderId": "WO-000668",
+    "message": "Shift boundary issue: WO-000668 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-006",
+    "workOrderId": "WO-000716",
+    "message": "Shift boundary issue: WO-000716 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-008",
+    "workOrderId": "WO-000798",
+    "message": "Shift boundary issue: WO-000798 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-010",
+    "workOrderId": "WO-000850",
+    "message": "Shift boundary issue: WO-000850 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-007",
+    "workOrderId": "WO-000857",
+    "message": "Shift boundary issue: WO-000857 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-006",
+    "workOrderId": "WO-000886",
+    "message": "Shift boundary issue: WO-000886 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-007",
+    "workOrderId": "WO-000887",
+    "message": "Shift boundary issue: WO-000887 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-004",
+    "workOrderId": "WO-000914",
+    "message": "Shift boundary issue: WO-000914 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-004",
+    "workOrderId": "WO-000944",
+    "message": "Shift boundary issue: WO-000944 has invalid active-time placement"
+  },
+  {
+    "type": "SHIFT",
+    "workCenterId": "WC-010",
+    "workOrderId": "WO-001000",
+    "message": "Shift boundary issue: WO-001000 has invalid active-time placement"
+  }
+]

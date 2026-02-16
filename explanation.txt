@@ -1,0 +1,1 @@
+Topological (dependency-aware) scheduling with critical-path-aware ready-queue prioritization. Each work center schedules sequentially forward using a cursor, respecting shift boundaries and fixed maintenance blocks. Maintenance work orders remain fixed. A post-pass restores original timestamps when globally feasible to minimize moved work orders.

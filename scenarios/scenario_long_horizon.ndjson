@@ -1,0 +1,2 @@
+{"docId":"WC-LH","docType":"workCenter","data":{"name":"Weekly One-Hour Cell","shifts":[{"dayOfWeek":1,"startHour":8,"endHour":9}],"maintenanceWindows":[]}}
+{"docId":"WO-LH-1","docType":"workOrder","data":{"workOrderNumber":"WO-LH-1","manufacturingOrderId":"MO-LH","workCenterId":"WC-LH","startDate":"2026-03-02T08:00:00Z","endDate":"2026-03-02T09:00:00Z","durationMinutes":180,"isMaintenance":false,"dependsOnWorkOrderIds":[]}}

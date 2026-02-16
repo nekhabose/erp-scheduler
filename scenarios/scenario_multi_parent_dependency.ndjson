@@ -1,0 +1,5 @@
+{"docId":"WC-MP-A","docType":"workCenter","data":{"name":"Line A","shifts":[{"dayOfWeek":1,"startHour":8,"endHour":17}],"maintenanceWindows":[]}}
+{"docId":"WC-MP-B","docType":"workCenter","data":{"name":"Line B","shifts":[{"dayOfWeek":1,"startHour":8,"endHour":17}],"maintenanceWindows":[]}}
+{"docId":"WO-MP-1","docType":"workOrder","data":{"workOrderNumber":"WO-MP-1","manufacturingOrderId":"MO-MP","workCenterId":"WC-MP-A","startDate":"2026-03-02T08:00:00Z","endDate":"2026-03-02T09:00:00Z","durationMinutes":60,"isMaintenance":false,"dependsOnWorkOrderIds":[]}}
+{"docId":"WO-MP-2","docType":"workOrder","data":{"workOrderNumber":"WO-MP-2","manufacturingOrderId":"MO-MP","workCenterId":"WC-MP-B","startDate":"2026-03-02T08:00:00Z","endDate":"2026-03-02T10:00:00Z","durationMinutes":120,"isMaintenance":false,"dependsOnWorkOrderIds":[]}}
+{"docId":"WO-MP-C","docType":"workOrder","data":{"workOrderNumber":"WO-MP-C","manufacturingOrderId":"MO-MP","workCenterId":"WC-MP-A","startDate":"2026-03-02T08:30:00Z","endDate":"2026-03-02T09:30:00Z","durationMinutes":60,"isMaintenance":false,"dependsOnWorkOrderIds":["WO-MP-1","WO-MP-2"]}}

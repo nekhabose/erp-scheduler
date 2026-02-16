@@ -1,0 +1,25 @@
+{
+  "name": "erp",
+  "version": "1.0.0",
+  "description": "Production schedule reflow technical test solution",
+  "main": "index.js",
+  "scripts": {
+    "reflow": "ts-node src/index.ts sample_100k.ndjson",
+    "scenarios": "ts-node src/run-scenarios.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test -r ts-node/register src/tests/reflow.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@datastructures-js/priority-queue": "^6.3.5",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
